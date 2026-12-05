@@ -1,0 +1,6 @@
+ScoreXtract local runner
+
+Extract the whole folder before starting. Connect to the internet for the first run.
+For a one-time background installation open https://scorextract.pages.dev/guide/#installation and copy the command for your operating system.
+To run manually instead, open ScoreXtract.cmd on Windows or run ./ScoreXtract.sh on Linux or ./ScoreXtract.command on macOS. Keep that terminal open.
+When ready, the Local Runner opens the editor with its actual port in the address. You can also copy the Open editor URL from the terminal. When the light turns green, paste the video link and choose Import.
